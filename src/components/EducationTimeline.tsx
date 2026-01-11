@@ -30,7 +30,7 @@ const EducationTimeline: React.FC = () => {
       id: 3,
       years: "201X–202X",
       degree: "Secondary Education",
-      institution: "Delhi Public School",
+      institution: "sudan Public School",
       grade: "CGPA: XX/10"
     }
   ];
